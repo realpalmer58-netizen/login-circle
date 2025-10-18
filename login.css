@@ -1,0 +1,38 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    background: #000;
+    color: white;
+}
+.box{
+    width: 300px;
+    padding: 20px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    color: rgb(8, 217, 240);
+    transform: translate(-50%,-50%);
+    background: #191919;
+    text-align: center;
+    border-radius: 14em;
+    box-shadow:3px 5px 50px 50px red;
+   
+}
+
+
+ input{
+    border:0;
+    background: none;
+    display: block;
+    margin: 20px auto;
+    text-align: center;
+    border:3px solid rgb(0, 102, 255);
+    padding: 14px 10px;
+    width: 200px;
+    outline: none;
+    color: white;
+    border-radius: 24px;
+    transition: 1s;
+
+}
